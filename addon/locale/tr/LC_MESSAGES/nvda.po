@@ -1,0 +1,638 @@
+# CW Master Pro NVDA Add-on - Turkish Translation
+# Copyright (C) 2026 Melhym Quemel
+# This file is distributed under the same license as the CW Master Pro NVDA add-on.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cwMaster 1.0.0\n"
+"Report-Msgid-Bugs-To: Melhym Quemel <mpquemel@gmail.com>\n"
+"POT-Creation-Date: 2026-12-30 00:00+0000\n"
+"PO-Revision-Date: 2026-12-30 00:00+0000\n"
+"Last-Translator: Turkish translator <tr@li.org>\n"
+"Language-Team: Turkish <tr@li.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: addon/globalPlugins/cwMaster/__init__.py:48
+#: addon/globalPlugins/cwMaster/interface/settings.py:91
+msgid "CW Master Pro"
+msgstr "CW Master Pro"
+
+#: addon/globalPlugins/cwMaster/__init__.py:175
+msgid "Open the CW Master Pro Morse Code Trainer window"
+msgstr "CW Master Pro Mors Alfabesi Eğitim penceresini aç"
+
+#: addon/globalPlugins/cwMaster/__init__.py:184
+msgid "Open CW Master Pro settings"
+msgstr "CW Master Pro ayarlarını aç"
+
+#: addon/globalPlugins/cwMaster/__init__.py:101
+msgid "CW &Master Pro..."
+msgstr "CW &Master Pro..."
+
+#: addon/globalPlugins/cwMaster/__init__.py:171
+msgid "Could not open CW Master Pro."
+msgstr "CW Master Pro açılamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:84
+#: addon/globalPlugins/cwMaster/interface/gui.py:316
+msgid "Transmit"
+msgstr "Gönderim"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:86
+msgid "Receive (listening copy)"
+msgstr "Alım (dinleyerek kopyalama)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:88
+msgid "Koch method"
+msgstr "Koch yöntemi"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:175
+msgid "&Saved presets:"
+msgstr "&Kayıtlı ön ayarlar:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:228
+msgid "Delete Preset"
+msgstr "Ön Ayarı Sil"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:263
+msgid "&Recent sessions (last 10):"
+msgstr "&Son oturumlar (son 10):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:269
+msgid "Date"
+msgstr "Tarih"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:271
+msgid "Mode"
+msgstr "Mod"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:273
+msgid "WPM"
+msgstr "WPM"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:275
+msgid "Accuracy"
+msgstr "Doğruluk"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:277
+msgid "Duration"
+msgstr "Süre"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:317
+msgid "Receive"
+msgstr "Alım"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:318
+msgid "Koch"
+msgstr "Koch"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:341
+msgid "Clear all recorded CW training statistics?"
+msgstr "Kaydedilmiş tüm CW eğitim istatistikleri temizlensin mi?"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:343
+msgid "Clear History"
+msgstr "Geçmişi Temizle"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:350
+msgid "Training history cleared."
+msgstr "Eğitim geçmişi temizlendi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:434
+msgid "&Text to transmit:"
+msgstr "&Gönderilecek metin:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:444
+msgid "&Your copied text (Receive / Koch):"
+msgstr "Kopyaladığınız met&in (Alım / Koch):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:898
+msgid "Preset name:"
+msgstr "Ön ayar adı:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:898
+msgid "Save CW Preset"
+msgstr "CW Ön Ayarını Kaydet"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1287
+msgid "Exporting WAV file..."
+msgstr "WAV dosyası dışa aktarılıyor..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:162
+msgid "Manage CW Presets"
+msgstr "CW Ön Ayarlarını Yönet"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:184
+msgid "&Load"
+msgstr "&Yükle"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:189
+msgid "&Delete"
+msgstr "&Sil"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:194
+#: addon/globalPlugins/cwMaster/interface/gui.py:286
+msgid "&Close"
+msgstr "&Kapat"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:208
+msgid "Please select a preset first."
+msgstr "Lütfen önce bir ön ayar seçin."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:220
+msgid "Please select a preset to delete."
+msgstr "Lütfen silmek için bir ön ayar seçin."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:241
+msgid "Could not delete preset."
+msgstr "Ön ayar silinemedi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:251
+msgid "CW Master Pro - Statistics"
+msgstr "CW Master Pro - İstatistikler"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:281
+msgid "C&lear History"
+msgstr "Geçmişi &Temizle"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:333
+msgid "N/A"
+msgstr "Yok"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:369
+msgid "CW Master Pro - Morse Code Training Station"
+msgstr "CW Master Pro - Mors Alfabesi Eğitim İstasyonu"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:425
+msgid "&Mask text (blind copy)"
+msgstr "Metni gizl&e (kör kopyalama)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:452
+msgid "&Check Answer"
+msgstr "&Cevabı Kontrol Et"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:457
+msgid "Start &Lesson"
+msgstr "&Dersi Başlat"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:462
+msgid "&Next Lesson"
+msgstr "&Sonraki Ders"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:467
+msgid "Pre&vious Lesson"
+msgstr "Önce&ki Ders"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:507
+msgid "&Generate Groups (Ctrl+G)"
+msgstr "Grup Ol&uştur (Ctrl+G)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:512
+msgid "Practice &QSO"
+msgstr "Alıştırma &QSO"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:517
+msgid "Contest ser&ial"
+msgstr "Yarışma se&ri numarası"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:522
+msgid "&Save Preset (Ctrl+S)"
+msgstr "Ön Ayarı Ka&ydet (Ctrl+S)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:527
+msgid "Manage P&resets..."
+msgstr "Ön Ayarları Yöne&t..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:576
+msgid "QSB fading"
+msgstr "QSB sönümleme"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:591
+msgid "Poor &Conditions"
+msgstr "Kötü Koşul&lar"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:598
+msgid "WPM &Down (F7)"
+msgstr "WPM A&zalt (F7)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:603
+msgid "WPM &Up (F8)"
+msgstr "WPM &Artır (F8)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:612
+msgid "&Play (F5)"
+msgstr "&Oynat (F5)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:617
+msgid "St&op (F6)"
+msgstr "D&urdur (F6)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:622
+msgid "&Export WAV..."
+msgstr "&WAV Dışa Aktar..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:627
+msgid "S&tatistics..."
+msgstr "İstatis&tikler..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:632
+msgid "Settin&gs..."
+msgstr "A&yarlar..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:637
+msgid "&Help (F1)"
+msgstr "Yar&dım (F1)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:642
+msgid "Cl&ose"
+msgstr "Ka&pat"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:690
+msgid "[Hidden in blind copy mode]"
+msgstr "[Kör kopyalama modunda gizlendi]"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:833
+msgid "Blind copy enabled. Transmitted text hidden in receive and Koch modes."
+msgstr ""
+"Kör kopyalama etkinleştirildi. Gönderilen metin alım ve Koch modlarında "
+"gizlendi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:836
+msgid "Blind copy disabled. Transmitted text visible."
+msgstr "Kör kopyalama devre dışı bırakıldı. Gönderilen metin görünür."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:894
+msgid "There is no text to save."
+msgstr "Kaydedilecek metin yok."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:919
+msgid "No saved presets found."
+msgstr "Kayıtlı ön ayar bulunamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:991
+msgid "Generate or enter text before checking your answer."
+msgstr "Cevabınızı kontrol etmeden önce metin oluşturun veya girin."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1092
+msgid "Clean band conditions restored: QRN 0 percent, QSB off."
+msgstr "Temiz bant koşulları geri yüklendi: QRN yüzde 0, QSB kapalı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1109
+msgid "Enter or generate text first."
+msgstr "Önce metin girin veya oluşturun."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1185
+msgid "No transmittable Morse characters found."
+msgstr "Gönderilebilir Mors karakteri bulunamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1249
+msgid "Stopped."
+msgstr "Durduruldu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1254
+msgid "File export is disabled on the secure desktop."
+msgstr "Güvenli masaüstünde dosya dışa aktarma devre dışıdır."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1260
+msgid "Enter or generate text before exporting WAV."
+msgstr "WAV dışa aktarmadan önce metin girin veya oluşturun."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1272
+msgid "Export CW Audio as WAV"
+msgstr "CW Sesini WAV Olarak Dışa Aktar"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1347
+msgid "Help documentation is unavailable on the secure desktop."
+msgstr "Yardım belgeleri güvenli masaüstünde kullanılamaz."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1353
+msgid "Help documentation is not installed yet."
+msgstr "Yardım belgeleri henüz yüklenmemiş."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:226
+msgid "Delete saved preset '{name}'?"
+msgstr "'{name}' kayıtlı ön ayarı silinsin mi?"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:304
+msgid ""
+"Total sessions: {total} | Average accuracy: {acc:.1f}% | Best speed: {wpm} "
+"WPM | Total practice: {dur:.1f} s"
+msgstr ""
+"Toplam oturum: {total} | Ortalama doğruluk: %{acc:.1f} | En iyi hız: {wpm} "
+"WPM | Toplam çalışma: {dur:.1f} sn"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:413
+msgid "Training &mode:"
+msgstr "Eğitim &modu:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:478
+msgid "Groups:"
+msgstr "Gruplar:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:488
+msgid "Size:"
+msgstr "Boyut:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:498
+msgid "Alphabet:"
+msgstr "Alfabe:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:536
+msgid "Char WPM:"
+msgstr "Karakter WPM:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:541
+msgid "Farnsworth WPM:"
+msgstr "Farnsworth WPM:"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:551
+msgid "Tone (Hz):"
+msgstr "Ton (Hz):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:561
+msgid "Volume (%):"
+msgstr "Ses düzeyi (%):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:566
+msgid "QRN / Noise (%):"
+msgstr "QRN / Gürültü (%):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:581
+msgid "QSB period (s):"
+msgstr "QSB periyodu (sn):"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:711
+msgid "Lesson {lesson}/{max_lesson}: {chars} (Best: {best:.0f}%)"
+msgstr "Ders {lesson}/{max_lesson}: {chars} (En iyi: %{best:.0f})"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:825
+msgid "Mode: {mode}."
+msgstr "Mod: {mode}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:854
+msgid "Generated {count} groups of {size} characters."
+msgstr "{size} karakterlik {count} grup oluşturuldu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:953
+#: addon/globalPlugins/cwMaster/interface/gui.py:985
+#: addon/globalPlugins/cwMaster/interface/gui.py:963
+msgid "Lesson {lesson}: {chars}"
+msgstr "Ders {lesson}: {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1066
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent."
+msgstr ""
+"{total} karakterden {correct} tanesini doğru kopyaladınız, yüzde {pct:.0f}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1079
+#: addon/globalPlugins/cwMaster/interface/gui.py:1085
+msgid "{wpm} WPM."
+msgstr "{wpm} WPM."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1115
+msgid "Playback is already in progress. Press F6 to stop."
+msgstr "Oynatma zaten devam ediyor. Durdurmak için F6 tuşuna basın."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1164
+msgid "Error generating Morse audio."
+msgstr "Mors sesi oluşturulurken hata oluştu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1208
+msgid "Audio playback failed."
+msgstr "Ses oynatma başarısız oldu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1266
+msgid "A WAV export is already in progress."
+msgstr "Bir WAV dışa aktarma işlemi zaten devam ediyor."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1311
+msgid "WAV file exported successfully."
+msgstr "WAV dosyası başarıyla dışa aktarıldı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1314
+msgid "No valid Morse characters to export."
+msgstr "Dışa aktarılacak geçerli Mors karakteri yok."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1318
+msgid "Failed to export WAV file."
+msgstr "WAV dosyası dışa aktarılamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1342
+msgid "Could not open CW Master Pro settings."
+msgstr "CW Master Pro ayarları açılamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1361
+msgid "Opening CW Master Pro documentation."
+msgstr "CW Master Pro belgeleri açılıyor."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1368
+msgid "Could not open help documentation."
+msgstr "Yardım belgeleri açılamadı."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:238
+msgid "Preset '{name}' deleted."
+msgstr "'{name}' ön ayarı silindi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:325
+msgid "Koch L{lesson}"
+msgstr "Koch D{lesson}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:877
+msgid "Contest QSO generated with serial {serial:03d}."
+msgstr "{serial:03d} seri numarasıyla yarışma QSO'su oluşturuldu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:883
+msgid "Practice QSO generated with {callsign}."
+msgstr "{callsign} ile alıştırma QSO'su oluşturuldu."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:904
+msgid "Preset name cannot be empty."
+msgstr "Ön ayar adı boş olamaz."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:911
+msgid "Could not save preset."
+msgstr "Ön ayar kaydedilemedi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:967
+msgid "Already on the final lesson {lesson}: {chars}"
+msgstr "Zaten son derstesiniz {lesson}: {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:978
+msgid "Already on lesson {lesson}: {chars}"
+msgstr "Zaten {lesson}. derstesiniz: {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1098
+msgid "Poor band conditions enabled: QRN {noise} percent and QSB fading on."
+msgstr ""
+"Kötü bant koşulları etkinleştirildi: QRN yüzde {noise} ve QSB sönümleme "
+"açık."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:927
+msgid "Preset '{name}' loaded."
+msgstr "'{name}' ön ayarı yüklendi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1016
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Lesson {lesson} passed! You may advance to lesson {next_lesson}."
+msgstr ""
+"{total} karakterden {correct} tanesini doğru kopyaladınız, yüzde {pct:.0f}. "
+"{lesson}. ders geçildi! {next_lesson}. derse geçebilirsiniz."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1192
+msgid "Transmitting ({seconds:.1f} seconds)."
+msgstr "Gönderiliyor ({seconds:.1f} saniye)."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1364
+msgid "Help file located at {path}."
+msgstr "Yardım dosyasının konumu: {path}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:908
+msgid "Preset '{name}' saved."
+msgstr "'{name}' ön ayarı kaydedildi."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1030
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Final lesson {lesson} mastered!"
+msgstr ""
+"{total} karakterden {correct} tanesini doğru kopyaladınız, yüzde {pct:.0f}. "
+"Son ders olan {lesson}. derste ustalaştınız!"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1043
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Reach 90 percent to advance."
+msgstr ""
+"{total} karakterden {correct} tanesini doğru kopyaladınız, yüzde {pct:.0f}. "
+"İlerlemek için yüzde 90'a ulaşın."
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:75
+msgid "Letters (A-Z)"
+msgstr "Harfler (A-Z)"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:77
+msgid "Numbers (0-9)"
+msgstr "Rakamlar (0-9)"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:79
+msgid "Letters and numbers"
+msgstr "Harfler ve rakamlar"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:81
+msgid "Letters, numbers, and punctuation"
+msgstr "Harfler, rakamlar ve noktalama işaretleri"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:83
+msgid "Current Koch lesson"
+msgstr "Geçerli Koch dersi"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:102
+msgid "Station &callsign (optional):"
+msgstr "İstasyon ç&ağrı işareti (isteğe bağlı):"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:112
+msgid "Character &WPM:"
+msgstr "Karakter &WPM:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:121
+msgid "&Farnsworth WPM:"
+msgstr "&Farnsworth WPM:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:130
+msgid "Tone &pitch (Hz):"
+msgstr "&Ton perdesi (Hz):"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:139
+msgid "&Volume (%):"
+msgstr "&Ses düzeyi (%):"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:148
+msgid "QRN / &Noise (%):"
+msgstr "QRN / &Gürültü (%):"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:163
+msgid "QSB fading p&eriod (seconds):"
+msgstr "QSB sönümleme &periyodu (saniye):"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:172
+msgid "Default group &count:"
+msgstr "Varsayılan grup sa&yısı:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:181
+msgid "Default group &size:"
+msgstr "Varsayılan grup &boyutu:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:190
+msgid "Default &character set:"
+msgstr "Varsayılan &karakter kümesi:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:201
+msgid "Next contest serial &number:"
+msgstr "Sonraki yarışma seri &numarası:"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:108
+msgid "e.g., W1AW"
+msgstr "örn. W1AW"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:157
+msgid "Enable &QSB fading"
+msgstr "&QSB sönümlemeyi etkinleştir"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:210
+msgid "&Mask transmitted text in receive mode (blind copy)"
+msgstr "Alım modunda gönderilen &metni gizle (kör kopyalama)"
+
+#: buildVars.py:15
+msgid "CW Master Pro - Accessible Morse Code Trainer for Amateur Radio"
+msgstr ""
+"CW Master Pro - Amatör Telsizciler İçin Erişilebilir Mors Alfabesi Eğitmeni"
+
+#: buildVars.py:17
+msgid ""
+"Accessible Morse Code (CW) trainer and PCM audio generator for NVDA and "
+"amateur radio operators. Features exact PARIS timing and official ARRL "
+"Farnsworth spacing, raised-cosine click-free sine wave synthesis with "
+"configurable pitch (300-1200 Hz) and volume, realistic atmospheric QRN noise"
+" and ionospheric QSB fading simulation, Receive listening mode with "
+"character-by-character accuracy scoring and blind copy masking, progressive "
+"40-lesson Koch method training with persistent progress, parametrizable "
+"random groups, standard and contest QSO generation with sequential serial "
+"numbers, named text presets, session statistics, streaming WAV audio export,"
+" and localization in 17 languages."
+msgstr ""
+"NVDA ve amatör telsiz operatörleri için erişilebilir Mors alfabesi (CW) "
+"eğitmeni ve PCM ses üreteci. Tam PARIS zamanlaması ve resmi ARRL Farnsworth "
+"aralığı, ayarlanabilir ton perdesi (300-1200 Hz) ve ses düzeyiyle tıklamasız"
+" yükseltilmiş kosinüs sinüs dalgası sentezi, gerçekçi atmosferik QRN "
+"gürültüsü ve iyonosferik QSB sönümleme benzetimi, karakter bazlı doğruluk "
+"puanlamalı ve kör kopyalama gizlemeli Alım dinleme modu, kalıcı ilerleme "
+"kayıtlı 40 derslik aşamalı Koch yöntemi eğitimi, ayarlanabilir rastgele "
+"gruplar, ardışık seri numaralı standart ve yarışma QSO üretimi, "
+"adlandırılmış metin ön ayarları, oturum istatistikleri, akışlı WAV ses dışa "
+"aktarımı ve 17 dilde yerelleştirme sunar."
+
+#: buildVars.py:28
+msgid ""
+"Initial 1.0.0 production release for NVDA 2026.1+ (64-bit, Python 3.13+).\n"
+"- Full ITU-R M.1677-1 Morse table including punctuation, prosigns, and Latin CW characters.\n"
+"- High-speed pure-Python PCM synthesizer with raised-cosine envelope, ARRL Farnsworth, QRN, and QSB.\n"
+"- Receive listening mode with blind copy option and character-by-character accuracy grading.\n"
+"- Progressive 40-lesson Koch method trainer with persisted lesson progress and best scores.\n"
+"- Random groups, standard and contest QSO generator with sequential serials, presets, and statistics.\n"
+"- Streaming WAV export with instant cancellation and accessible NVDA Settings panel.\n"
+"- Safe global shortcut NVDA+Alt+Shift+M verified free of NVDA 2026.3.3 conflicts."
+msgstr ""
+"NVDA 2026.1+ (64-bit, Python 3.13+) için ilk 1.0.0 kararlı sürümü.\n"
+"- Noktalama işaretleri, prosign işaretleri ve Latin CW karakterlerini içeren tam ITU-R M.1677-1 Mors tablosu.\n"
+"- Yükseltilmiş kosinüs zarfı, ARRL Farnsworth, QRN ve QSB destekli yüksek hızlı saf Python PCM sentezleyici.\n"
+"- Kör kopyalama seçeneği ve karakter bazlı doğruluk değerlendirmesi sunan Alım dinleme modu.\n"
+"- Kalıcı ders ilerlemesi ve en iyi puan kayıtlı 40 derslik aşamalı Koch yöntemi eğitmeni.\n"
+"- Rastgele gruplar, ardışık seri numaralı standart ve yarışma QSO üreteci, ön ayarlar ve istatistikler.\n"
+"- Anında iptal destekli akışlı WAV dışa aktarımı ve erişilebilir NVDA Ayarları paneli.\n"
+"- NVDA 2026.3.3 ile çakışmadığı doğrulanan güvenli genel kısayol NVDA+Alt+Shift+M."

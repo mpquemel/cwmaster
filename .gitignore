@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+_build/
+*.tmp
+*.nvda-addon
+.pytest_cache/
+.sconsign.dblite
+.DS_Store
+nvda.pot
+
+# Development scratch (not part of the published add-on)
+revisao-20261229/
+RELATORIO-*.md
+manifest-original.ini
+.sconsign.dblite

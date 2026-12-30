@@ -1,0 +1,643 @@
+# CW Master Pro NVDA Add-on - French Translation
+# Copyright (C) 2026 Melhym Quemel
+# This file is distributed under the same license as the CW Master Pro NVDA add-on.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cwMaster 1.0.0\n"
+"Report-Msgid-Bugs-To: Melhym Quemel <mpquemel@gmail.com>\n"
+"POT-Creation-Date: 2026-12-30 00:00+0000\n"
+"PO-Revision-Date: 2026-12-30 00:00+0000\n"
+"Last-Translator: French translator <fr@li.org>\n"
+"Language-Team: French <fr@li.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: addon/globalPlugins/cwMaster/__init__.py:48
+#: addon/globalPlugins/cwMaster/interface/settings.py:91
+msgid "CW Master Pro"
+msgstr "CW Master Pro"
+
+#: addon/globalPlugins/cwMaster/__init__.py:175
+msgid "Open the CW Master Pro Morse Code Trainer window"
+msgstr "Ouvrir la fenêtre de l'entraîneur de code Morse CW Master Pro"
+
+#: addon/globalPlugins/cwMaster/__init__.py:184
+msgid "Open CW Master Pro settings"
+msgstr "Ouvrir les paramètres de CW Master Pro"
+
+#: addon/globalPlugins/cwMaster/__init__.py:101
+msgid "CW &Master Pro..."
+msgstr "CW &Master Pro..."
+
+#: addon/globalPlugins/cwMaster/__init__.py:171
+msgid "Could not open CW Master Pro."
+msgstr "Impossible d'ouvrir CW Master Pro."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:84
+#: addon/globalPlugins/cwMaster/interface/gui.py:316
+msgid "Transmit"
+msgstr "Émission"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:86
+msgid "Receive (listening copy)"
+msgstr "Réception (copie à l'écoute)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:88
+msgid "Koch method"
+msgstr "Méthode Koch"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:175
+msgid "&Saved presets:"
+msgstr "&Préréglages enregistrés :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:228
+msgid "Delete Preset"
+msgstr "Supprimer le préréglage"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:263
+msgid "&Recent sessions (last 10):"
+msgstr "&Sessions récentes (10 dernières) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:269
+msgid "Date"
+msgstr "Date"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:271
+msgid "Mode"
+msgstr "Mode"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:273
+msgid "WPM"
+msgstr "MPM"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:275
+msgid "Accuracy"
+msgstr "Précision"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:277
+msgid "Duration"
+msgstr "Durée"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:317
+msgid "Receive"
+msgstr "Réception"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:318
+msgid "Koch"
+msgstr "Koch"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:341
+msgid "Clear all recorded CW training statistics?"
+msgstr "Effacer toutes les statistiques d'entraînement CW enregistrées ?"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:343
+msgid "Clear History"
+msgstr "Effacer l'historique"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:350
+msgid "Training history cleared."
+msgstr "Historique d'entraînement effacé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:434
+msgid "&Text to transmit:"
+msgstr "Te&xte à transmettre :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:444
+msgid "&Your copied text (Receive / Koch):"
+msgstr "Votre texte copié (Réception / &Koch) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:898
+msgid "Preset name:"
+msgstr "Nom du préréglage :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:898
+msgid "Save CW Preset"
+msgstr "Enregistrer le préréglage CW"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1287
+msgid "Exporting WAV file..."
+msgstr "Exportation du fichier WAV..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:162
+msgid "Manage CW Presets"
+msgstr "Gérer les préréglages CW"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:184
+msgid "&Load"
+msgstr "&Charger"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:189
+msgid "&Delete"
+msgstr "&Supprimer"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:194
+#: addon/globalPlugins/cwMaster/interface/gui.py:286
+msgid "&Close"
+msgstr "&Fermer"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:208
+msgid "Please select a preset first."
+msgstr "Veuillez d'abord sélectionner un préréglage."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:220
+msgid "Please select a preset to delete."
+msgstr "Veuillez sélectionner un préréglage à supprimer."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:241
+msgid "Could not delete preset."
+msgstr "Impossible de supprimer le préréglage."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:251
+msgid "CW Master Pro - Statistics"
+msgstr "CW Master Pro - Statistiques"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:281
+msgid "C&lear History"
+msgstr "&Effacer l'historique"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:333
+msgid "N/A"
+msgstr "N/D"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:369
+msgid "CW Master Pro - Morse Code Training Station"
+msgstr "CW Master Pro - Station d'entraînement au code Morse"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:425
+msgid "&Mask text (blind copy)"
+msgstr "Masquer le texte (c&opie à l'aveugle)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:452
+msgid "&Check Answer"
+msgstr "&Vérifier la réponse"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:457
+msgid "Start &Lesson"
+msgstr "&Démarrer la leçon"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:462
+msgid "&Next Lesson"
+msgstr "Leçon &suivante"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:467
+msgid "Pre&vious Lesson"
+msgstr "Leçon précéde&nte"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:507
+msgid "&Generate Groups (Ctrl+G)"
+msgstr "&Générer des groupes (Ctrl+G)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:512
+msgid "Practice &QSO"
+msgstr "&QSO d'entraînement"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:517
+msgid "Contest ser&ial"
+msgstr "Sér&ie de concours"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:522
+msgid "&Save Preset (Ctrl+S)"
+msgstr "&Enregistrer le préréglage (Ctrl+S)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:527
+msgid "Manage P&resets..."
+msgstr "Gé&rer les préréglages..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:576
+msgid "QSB fading"
+msgstr "Évanouissement QSB"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:591
+msgid "Poor &Conditions"
+msgstr "Mauvaises &conditions"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:598
+msgid "WPM &Down (F7)"
+msgstr "&Baisser MPM (F7)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:603
+msgid "WPM &Up (F8)"
+msgstr "A&ugmenter MPM (F8)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:612
+msgid "&Play (F5)"
+msgstr "&Lire (F5)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:617
+msgid "St&op (F6)"
+msgstr "&Arrêter (F6)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:622
+msgid "&Export WAV..."
+msgstr "Exporter en &WAV..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:627
+msgid "S&tatistics..."
+msgstr "Sta&tistiques..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:632
+msgid "Settin&gs..."
+msgstr "&Paramètres..."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:637
+msgid "&Help (F1)"
+msgstr "&Aide (F1)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:642
+msgid "Cl&ose"
+msgstr "&Fermer"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:690
+msgid "[Hidden in blind copy mode]"
+msgstr "[Masqué en mode copie à l'aveugle]"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:833
+msgid "Blind copy enabled. Transmitted text hidden in receive and Koch modes."
+msgstr ""
+"Copie à l'aveugle activée. Le texte transmis est masqué en modes réception "
+"et Koch."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:836
+msgid "Blind copy disabled. Transmitted text visible."
+msgstr "Copie à l'aveugle désactivée. Le texte transmis est visible."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:894
+msgid "There is no text to save."
+msgstr "Il n'y a aucun texte à enregistrer."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:919
+msgid "No saved presets found."
+msgstr "Aucun préréglage enregistré trouvé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:991
+msgid "Generate or enter text before checking your answer."
+msgstr "Générez ou saisissez du texte avant de vérifier votre réponse."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1092
+msgid "Clean band conditions restored: QRN 0 percent, QSB off."
+msgstr ""
+"Conditions de bande dégagées rétablies : QRN 0 pour cent, QSB désactivé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1109
+msgid "Enter or generate text first."
+msgstr "Saisissez ou générez d'abord du texte."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1185
+msgid "No transmittable Morse characters found."
+msgstr "Aucun caractère Morse transmissible trouvé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1249
+msgid "Stopped."
+msgstr "Arrêté."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1254
+msgid "File export is disabled on the secure desktop."
+msgstr "L'exportation de fichiers est désactivée sur le bureau sécurisé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1260
+msgid "Enter or generate text before exporting WAV."
+msgstr "Saisissez ou générez du texte avant d'exporter en WAV."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1272
+msgid "Export CW Audio as WAV"
+msgstr "Exporter l'audio CW en WAV"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1347
+msgid "Help documentation is unavailable on the secure desktop."
+msgstr "La documentation d'aide n'est pas disponible sur le bureau sécurisé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1353
+msgid "Help documentation is not installed yet."
+msgstr "La documentation d'aide n'est pas encore installée."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:226
+msgid "Delete saved preset '{name}'?"
+msgstr "Supprimer le préréglage enregistré « {name} » ?"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:304
+msgid ""
+"Total sessions: {total} | Average accuracy: {acc:.1f}% | Best speed: {wpm} "
+"WPM | Total practice: {dur:.1f} s"
+msgstr ""
+"Total des sessions : {total} | Précision moyenne : {acc:.1f} % | Meilleure "
+"vitesse : {wpm} MPM | Pratique totale : {dur:.1f} s"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:413
+msgid "Training &mode:"
+msgstr "&Mode d'entraînement :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:478
+msgid "Groups:"
+msgstr "Groupes :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:488
+msgid "Size:"
+msgstr "Taille :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:498
+msgid "Alphabet:"
+msgstr "Alphabet :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:536
+msgid "Char WPM:"
+msgstr "MPM des caractères :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:541
+msgid "Farnsworth WPM:"
+msgstr "MPM Farnsworth :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:551
+msgid "Tone (Hz):"
+msgstr "Tonalité (Hz) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:561
+msgid "Volume (%):"
+msgstr "Volume (%) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:566
+msgid "QRN / Noise (%):"
+msgstr "QRN / Bruit (%) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:581
+msgid "QSB period (s):"
+msgstr "Période QSB (s) :"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:711
+msgid "Lesson {lesson}/{max_lesson}: {chars} (Best: {best:.0f}%)"
+msgstr "Leçon {lesson}/{max_lesson} : {chars} (Meilleur : {best:.0f} %)"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:825
+msgid "Mode: {mode}."
+msgstr "Mode : {mode}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:854
+msgid "Generated {count} groups of {size} characters."
+msgstr "{count} groupes de {size} caractères générés."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:953
+#: addon/globalPlugins/cwMaster/interface/gui.py:985
+#: addon/globalPlugins/cwMaster/interface/gui.py:963
+msgid "Lesson {lesson}: {chars}"
+msgstr "Leçon {lesson} : {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1066
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent."
+msgstr ""
+"Vous avez copié correctement {correct} caractères sur {total}, soit "
+"{pct:.0f} pour cent."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1079
+#: addon/globalPlugins/cwMaster/interface/gui.py:1085
+msgid "{wpm} WPM."
+msgstr "{wpm} MPM."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1115
+msgid "Playback is already in progress. Press F6 to stop."
+msgstr "Une lecture est déjà en cours. Appuyez sur F6 pour l'arrêter."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1164
+msgid "Error generating Morse audio."
+msgstr "Erreur lors de la génération de l'audio Morse."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1208
+msgid "Audio playback failed."
+msgstr "Échec de la lecture audio."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1266
+msgid "A WAV export is already in progress."
+msgstr "Une exportation WAV est déjà en cours."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1311
+msgid "WAV file exported successfully."
+msgstr "Fichier WAV exporté avec succès."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1314
+msgid "No valid Morse characters to export."
+msgstr "Aucun caractère Morse valide à exporter."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1318
+msgid "Failed to export WAV file."
+msgstr "Échec de l'exportation du fichier WAV."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1342
+msgid "Could not open CW Master Pro settings."
+msgstr "Impossible d'ouvrir les paramètres de CW Master Pro."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1361
+msgid "Opening CW Master Pro documentation."
+msgstr "Ouverture de la documentation de CW Master Pro."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1368
+msgid "Could not open help documentation."
+msgstr "Impossible d'ouvrir la documentation d'aide."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:238
+msgid "Preset '{name}' deleted."
+msgstr "Préréglage « {name} » supprimé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:325
+msgid "Koch L{lesson}"
+msgstr "Koch L{lesson}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:877
+msgid "Contest QSO generated with serial {serial:03d}."
+msgstr "QSO de concours généré avec le numéro de série {serial:03d}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:883
+msgid "Practice QSO generated with {callsign}."
+msgstr "QSO d'entraînement généré avec {callsign}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:904
+msgid "Preset name cannot be empty."
+msgstr "Le nom du préréglage ne peut pas être vide."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:911
+msgid "Could not save preset."
+msgstr "Impossible d'enregistrer le préréglage."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:967
+msgid "Already on the final lesson {lesson}: {chars}"
+msgstr "Vous êtes déjà à la dernière leçon {lesson} : {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:978
+msgid "Already on lesson {lesson}: {chars}"
+msgstr "Vous êtes déjà à la leçon {lesson} : {chars}"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1098
+msgid "Poor band conditions enabled: QRN {noise} percent and QSB fading on."
+msgstr ""
+"Mauvaises conditions de bande activées : QRN {noise} pour cent et "
+"évanouissement QSB activé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:927
+msgid "Preset '{name}' loaded."
+msgstr "Préréglage « {name} » chargé."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1016
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Lesson {lesson} passed! You may advance to lesson {next_lesson}."
+msgstr ""
+"Vous avez copié correctement {correct} caractères sur {total}, soit "
+"{pct:.0f} pour cent. Leçon {lesson} réussie ! Vous pouvez passer à la leçon "
+"{next_lesson}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1192
+msgid "Transmitting ({seconds:.1f} seconds)."
+msgstr "Transmission en cours ({seconds:.1f} secondes)."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1364
+msgid "Help file located at {path}."
+msgstr "Fichier d'aide situé à {path}."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:908
+msgid "Preset '{name}' saved."
+msgstr "Préréglage « {name} » enregistré."
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1030
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Final lesson {lesson} mastered!"
+msgstr ""
+"Vous avez copié correctement {correct} caractères sur {total}, soit "
+"{pct:.0f} pour cent. Dernière leçon {lesson} maîtrisée !"
+
+#: addon/globalPlugins/cwMaster/interface/gui.py:1043
+msgid ""
+"You copied {correct} of {total} characters correctly, {pct:.0f} percent. "
+"Reach 90 percent to advance."
+msgstr ""
+"Vous avez copié correctement {correct} caractères sur {total}, soit "
+"{pct:.0f} pour cent. Atteignez 90 pour cent pour avancer."
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:75
+msgid "Letters (A-Z)"
+msgstr "Lettres (A-Z)"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:77
+msgid "Numbers (0-9)"
+msgstr "Chiffres (0-9)"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:79
+msgid "Letters and numbers"
+msgstr "Lettres et chiffres"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:81
+msgid "Letters, numbers, and punctuation"
+msgstr "Lettres, chiffres et ponctuation"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:83
+msgid "Current Koch lesson"
+msgstr "Leçon Koch actuelle"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:102
+msgid "Station &callsign (optional):"
+msgstr "&Indicatif de la station (facultatif) :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:112
+msgid "Character &WPM:"
+msgstr "MPM des &caractères :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:121
+msgid "&Farnsworth WPM:"
+msgstr "MPM &Farnsworth :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:130
+msgid "Tone &pitch (Hz):"
+msgstr "&Hauteur de tonalité (Hz) :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:139
+msgid "&Volume (%):"
+msgstr "&Volume (%) :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:148
+msgid "QRN / &Noise (%):"
+msgstr "QRN / &Bruit (%) :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:163
+msgid "QSB fading p&eriod (seconds):"
+msgstr "&Période d'évanouissement QSB (secondes) :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:172
+msgid "Default group &count:"
+msgstr "Nombre de &groupes par défaut :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:181
+msgid "Default group &size:"
+msgstr "&Taille de groupe par défaut :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:190
+msgid "Default &character set:"
+msgstr "&Jeu de caractères par défaut :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:201
+msgid "Next contest serial &number:"
+msgstr "Prochain &numéro de série de concours :"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:108
+msgid "e.g., W1AW"
+msgstr "ex. : W1AW"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:157
+msgid "Enable &QSB fading"
+msgstr "Activer l'évanouissement &QSB"
+
+#: addon/globalPlugins/cwMaster/interface/settings.py:210
+msgid "&Mask transmitted text in receive mode (blind copy)"
+msgstr "&Masquer le texte transmis en mode réception (copie à l'aveugle)"
+
+#: buildVars.py:15
+msgid "CW Master Pro - Accessible Morse Code Trainer for Amateur Radio"
+msgstr ""
+"CW Master Pro - Entraîneur accessible de code Morse pour radioamateurs"
+
+#: buildVars.py:17
+msgid ""
+"Accessible Morse Code (CW) trainer and PCM audio generator for NVDA and "
+"amateur radio operators. Features exact PARIS timing and official ARRL "
+"Farnsworth spacing, raised-cosine click-free sine wave synthesis with "
+"configurable pitch (300-1200 Hz) and volume, realistic atmospheric QRN noise"
+" and ionospheric QSB fading simulation, Receive listening mode with "
+"character-by-character accuracy scoring and blind copy masking, progressive "
+"40-lesson Koch method training with persistent progress, parametrizable "
+"random groups, standard and contest QSO generation with sequential serial "
+"numbers, named text presets, session statistics, streaming WAV audio export,"
+" and localization in 17 languages."
+msgstr ""
+"Entraîneur accessible de code Morse (CW) et générateur audio PCM pour NVDA "
+"et les radioamateurs. Comprend une temporisation PARIS exacte et un "
+"espacement Farnsworth officiel de l'ARRL, une synthèse sinusoïdale sans "
+"clics à enveloppe en cosinus surélevé avec hauteur (300-1200 Hz) et volume "
+"réglables, une simulation réaliste du bruit atmosphérique QRN et de "
+"l'évanouissement ionosphérique QSB, un mode de réception à l'écoute avec "
+"évaluation de la précision caractère par caractère et masquage en copie à "
+"l'aveugle, un entraînement progressif par la méthode Koch en 40 leçons avec "
+"progression enregistrée, des groupes aléatoires paramétrables, la génération"
+" de QSO standards et de concours avec numéros de série séquentiels, des "
+"préréglages de texte nommés, des statistiques de session, l'exportation "
+"audio WAV en flux continu et la traduction en 17 langues."
+
+#: buildVars.py:28
+msgid ""
+"Initial 1.0.0 production release for NVDA 2026.1+ (64-bit, Python 3.13+).\n"
+"- Full ITU-R M.1677-1 Morse table including punctuation, prosigns, and Latin CW characters.\n"
+"- High-speed pure-Python PCM synthesizer with raised-cosine envelope, ARRL Farnsworth, QRN, and QSB.\n"
+"- Receive listening mode with blind copy option and character-by-character accuracy grading.\n"
+"- Progressive 40-lesson Koch method trainer with persisted lesson progress and best scores.\n"
+"- Random groups, standard and contest QSO generator with sequential serials, presets, and statistics.\n"
+"- Streaming WAV export with instant cancellation and accessible NVDA Settings panel.\n"
+"- Safe global shortcut NVDA+Alt+Shift+M verified free of NVDA 2026.3.3 conflicts."
+msgstr ""
+"Version initiale 1.0.0 de production pour NVDA 2026.1+ (64 bits, Python 3.13+).\n"
+"- Table Morse complète ITU-R M.1677-1 incluant la ponctuation, les signaux de procédure (prosigns) et les caractères CW latins.\n"
+"- Synthétiseur PCM haute vitesse en Python pur avec enveloppe en cosinus surélevé, Farnsworth ARRL, QRN et QSB.\n"
+"- Mode réception à l'écoute avec option copie à l'aveugle et notation de précision caractère par caractère.\n"
+"- Entraîneur progressif par la méthode Koch en 40 leçons avec sauvegarde de la progression et des meilleurs scores.\n"
+"- Groupes aléatoires, générateur de QSO standards et de concours avec numéros de série séquentiels, préréglages et statistiques.\n"
+"- Exportation WAV en flux continu avec annulation instantanée et panneau accessible dans les paramètres de NVDA.\n"
+"- Raccourci global sûr NVDA+Alt+Shift+M vérifié sans conflit dans NVDA 2026.3.3."
